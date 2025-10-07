@@ -1,0 +1,37 @@
+<div class="container mt-4">
+  <!-- Header -->
+  <div class="d-flex justify-content-between align-items-center mb-4 p-3 bg-secondary text-white shadow-sm rounded">
+    <h3 class="mb-0 flex-grow-1">{{ 'COURSE_LIST.TITLE' | translate }}</h3>
+    <a routerLink="/courses" class="btn btn-outline-light" title="{{ 'COURSE_LIST.BACK_TO_DASHBOARD' | translate }}"
+      data-bs-toggle="tooltip" data-bs-placement="top">
+      <i class="bi bi-arrow-left-circle"></i>
+    </a>
+  </div>
+
+  <div class="list-group">
+    <div
+      class="list-group-item list-group-item-action flex-column flex-md-row d-flex align-items-start align-items-md-center justify-content-between mb-2 shadow-sm">
+      <div class="flex-grow-1">
+        <!-- course Details -->
+        <div class="fw-bold mb-1">
+          <i class="bi bi-book"></i>
+          <span class="ms-1">{{ course.title || ('COURSE_LIST.NO_TITLE' | translate) }}</span>
+        </div>
+        <div class="small text-muted mb-2" *ngIf="course.description">
+          <i class="bi bi-card-text"></i>
+          <span class="ms-1">{{ course.description }}</span>
+        </div>
+        <div class="small text-muted mb-2" *ngIf="course.lecturer">
+          <i class="bi bi-person-badge"></i>
+          <span class="ms-1">{{ course.lecturer.lastName + ' ' + course.lecturer.firstName }}</span>
+        </div>
+        <div class="small text-muted" *ngIf="course.startDate && course.endDate">
+          <i class="bi bi-calendar-range"></i>
+          <span class="ms-1">{{ course.startDate | date:'dd.MM.yyyy' }} - {{ course.endDate | date:'dd.MM.yyyy'
+            }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>

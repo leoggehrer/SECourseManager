@@ -1,0 +1,60 @@
+﻿//@GeneratedCode
+@startuml SECourseManager.Logic.Entities.App.Course
++class Course #whitesmoke {
+    - Int32 _lecturerId
+    - String _title
+    - String _description
+    - DateTime _startDate
+    - DateTime _endDate
+    - Lecturer _lecturer
+    ---
+     + Int32 getLecturerId()
+     + setLecturerId(Int32 value)
+     + String getTitle()
+     + setTitle(String value)
+     + String getDescription()
+     + setDescription(String value)
+     + DateTime getStartDate()
+     + setStartDate(DateTime value)
+     + DateTime getEndDate()
+     + setEndDate(DateTime value)
+     + Lecturer getLecturer()
+     + setLecturer(Lecturer value)
+    ---
+    + Int32 get_LecturerId()
+    + Void set_LecturerId(Int32 value)
+    + String get_Title()
+    + Void set_Title(String value)
+    + String get_Description()
+    + Void set_Description(String value)
+    + DateTime get_StartDate()
+    + Void set_StartDate(DateTime value)
+    + DateTime get_EndDate()
+    + Void set_EndDate(DateTime value)
+    + Lecturer get_Lecturer()
+    + Void set_Lecturer(Lecturer value)
+}
++abstract class EntityObject #white {
+    - Int32 _id
+    ---
+     + Int32 getId()
+     + setId(Int32 value)
+    ---
+    + Int32 get_Id()
+    + Void set_Id(Int32 value)
+}
++abstract class DbObject #white {
+}
+interface IIdentifiable #lightgrey {
+     + Int32 getId()
+     + setId(Int32 value)
+    ---
+    + Int32 get_Id()
+    + Void set_Id(Int32 value)
+    + Void CopyProperties(IIdentifiable other)
+}
+EntityObject <|-- Course
+DbObject <|-- EntityObject
+IIdentifiable ()- EntityObject
+Course --> "0..1" Lecturer
+@enduml

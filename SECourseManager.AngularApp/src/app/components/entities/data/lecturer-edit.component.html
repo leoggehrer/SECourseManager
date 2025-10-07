@@ -1,0 +1,40 @@
+﻿<div *ngIf="dataItem" class="card mt-4 shadow-sm">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h3 class="mb-0">
+            {{ (editMode ? 'LECTURER_EDIT.TITLE_EDIT' : 'LECTURER_EDIT.TITLE_CREATE') | translate }}
+        </h3>
+        <button type="button" class="btn btn-sm btn-danger" aria-label="Schließen" (click)="dismiss()">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+    <div class="card-body">
+        <form (ngSubmit)="submitForm()" #editForm="ngForm">
+            <div class="mb-3">
+                <label class="form-label">{{ 'LECTURER_EDIT.LABEL_PERSONALNUMBER' | translate }}</label>
+                <input class="form-control" [(ngModel)]="dataItem.personalNumber" name="personalNumber" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">{{ 'LECTURER_EDIT.LABEL_TITLE' | translate }}</label>
+                <input class="form-control" [(ngModel)]="dataItem.title" name="title" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">{{ 'LECTURER_EDIT.LABEL_FIRSTNAME' | translate }}</label>
+                <input class="form-control" [(ngModel)]="dataItem.firstName" name="firstName" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">{{ 'LECTURER_EDIT.LABEL_LASTNAME' | translate }}</label>
+                <input class="form-control" [(ngModel)]="dataItem.lastName" name="lastName" required />
+            </div>
+            <div class="d-flex justify-content-end gap-2 mt-4">
+                <button type="submit" class="btn btn-success" [disabled]="editForm.invalid || saveData">
+                    <i class="bi bi-check-circle me-1"></i>
+                    {{ 'COMMON.SAVE' | translate }}
+                </button>
+                <button type="button" class="btn btn-secondary" (click)="cancelForm()" [disabled]="saveData">
+                    <i class="bi bi-x-circle me-1"></i>
+                    {{ 'COMMON.CANCEL' | translate }}
+                </button>
+            </div>
+        </form>
+    </div>
+</div>

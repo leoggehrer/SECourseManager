@@ -1,0 +1,51 @@
+﻿//@GeneratedCode
+@startuml SECourseManager.Logic.Entities.App.CourseXStudent
++class CourseXStudent #whitesmoke {
+    - Int32 _courseId
+    - Int32 _studentId
+    - Course _course
+    - Student _student
+    ---
+     + Int32 getCourseId()
+     + setCourseId(Int32 value)
+     + Int32 getStudentId()
+     + setStudentId(Int32 value)
+     + Course getCourse()
+     + setCourse(Course value)
+     + Student getStudent()
+     + setStudent(Student value)
+    ---
+    + Int32 get_CourseId()
+    + Void set_CourseId(Int32 value)
+    + Int32 get_StudentId()
+    + Void set_StudentId(Int32 value)
+    + Course get_Course()
+    + Void set_Course(Course value)
+    + Student get_Student()
+    + Void set_Student(Student value)
+}
++abstract class EntityObject #white {
+    - Int32 _id
+    ---
+     + Int32 getId()
+     + setId(Int32 value)
+    ---
+    + Int32 get_Id()
+    + Void set_Id(Int32 value)
+}
++abstract class DbObject #white {
+}
+interface IIdentifiable #lightgrey {
+     + Int32 getId()
+     + setId(Int32 value)
+    ---
+    + Int32 get_Id()
+    + Void set_Id(Int32 value)
+    + Void CopyProperties(IIdentifiable other)
+}
+EntityObject <|-- CourseXStudent
+DbObject <|-- EntityObject
+IIdentifiable ()- EntityObject
+CourseXStudent --> "0..1" Course
+CourseXStudent --> "0..1" Student
+@enduml

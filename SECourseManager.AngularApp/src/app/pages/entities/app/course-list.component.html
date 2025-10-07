@@ -1,0 +1,95 @@
+﻿<!--Please adjust to the entity-->
+<div class="container mt-4">
+    <!-- Header -->
+	<div class="d-flex justify-content-between align-items-center mb-4 p-3 bg-secondary text-white shadow-sm rounded">
+		<h3 class="mb-0 flex-grow-1">{{ 'COURSE_LIST.TITLE' | translate }}</h3>
+		<a
+			routerLink="/dashboard"
+			class="btn btn-outline-light"
+			title="{{ 'COURSE_LIST.BACK_TO_DASHBOARD' | translate }}"
+			data-bs-toggle="tooltip"
+			data-bs-placement="top">
+			<i class="bi bi-arrow-left-circle"></i>
+		</a>
+	</div>
+
+    <!-- Action Buttons and Search -->
+	<div class="d-flex flex-column flex-md-row mb-3 gap-2">
+		<button
+			*ngIf="canAdd"
+			class="btn btn-primary"
+			(click)="addCommand()"
+			data-bs-toggle="tooltip"
+			[title]="'COURSE_LIST.ADD_ACTIVITY' | translate">
+			<i class="bi bi-plus"></i>
+		</button>
+
+		<input
+			*ngIf="canSearch"
+			type="text"
+			class="form-control"
+			[(ngModel)]="searchTerm"
+			[placeholder]="'COURSE_LIST.SEARCH_PLACEHOLDER' | translate"/>
+
+		<button
+			*ngIf="canRefresh"
+			class="btn btn-success"
+			(click)="reloadData()"
+			data-bs-toggle="tooltip"
+			[title]="'COURSE_LIST.REFRESH' | translate">
+			<i class="bi bi-arrow-clockwise"></i>
+		</button>
+	</div>
+
+    <!-- List Group -->
+	<ul class="list-group">
+		<li *ngFor="let item of dataItems" class="list-group-item list-group-item-action flex-column flex-md-row d-flex align-items-start align-items-md-center justify-content-between mb-2 shadow-sm">
+			<div class="flex-grow-1">
+                <!-- Item Details -->
+				<div class="fw-bold mb-1">
+					<i class="bi bi-book"></i>
+					<span class="ms-1">{{ item.title || ('COURSE_LIST.NO_TITLE' | translate) }}</span>
+				</div>
+				<div class="small text-muted mb-2" *ngIf="item.description">
+					<i class="bi bi-card-text"></i>
+					<span class="ms-1">{{ item.description }}</span>
+				</div>
+				<div class="small text-muted mb-2" *ngIf="item.lecturer">
+					<i class="bi bi-person-badge"></i>
+					<span class="ms-1">{{ item.lecturer.lastName + ' ' + item.lecturer.firstName }}</span>
+				</div>
+				<div class="small text-muted" *ngIf="item.startDate && item.endDate">
+					<i class="bi bi-calendar-range"></i>
+					<span class="ms-1">{{ item.startDate | date:'dd.MM.yyyy' }} - {{ item.endDate | date:'dd.MM.yyyy' }}</span>
+				</div>
+			</div>
+
+            <!-- Action Buttons -->
+			<div class="d-flex gap-2 mt-3 mt-md-0">
+                <a
+                    [class]="'btn btn-sm btn-outline-primary'"
+                    [routerLink]="['/coursestudents', item.id]"
+                    [title]="'COURSE_LIST.COURSE_STUDENTS' | translate">
+                    <i class="bi bi-list"></i>
+                </a>
+				<button
+					*ngIf="canEdit"
+					class="btn btn-sm btn-outline-secondary"
+					(click)="editCommand(item)"
+					[title]="'COURSE_LIST.EDIT' | translate">
+					<i class="bi bi-pencil"></i>
+				</button>
+				<button
+					*ngIf="canDelete"
+					class="btn btn-sm btn-outline-danger"
+					(click)="deleteCommand(item)"
+					[title]="'COURSE_LIST.DELETE' | translate">
+					<i class="bi bi-trash"></i>
+				</button>
+			</div>
+		</li>
+		<li *ngIf="dataItems.length === 0" class="list-group-item text-center text-muted">
+			{{ 'COURSE_LIST.EMPTY' | translate }}
+		</li>
+	</ul>
+</div>

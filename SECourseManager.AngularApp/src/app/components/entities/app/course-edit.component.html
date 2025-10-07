@@ -1,0 +1,51 @@
+﻿<div *ngIf="dataItem" class="card mt-4 shadow-sm">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h3 class="mb-0">
+            {{ (editMode ? 'COURSE_EDIT.TITLE_EDIT' : 'COURSE_EDIT.TITLE_CREATE') | translate }}
+        </h3>
+        <button type="button" class="btn btn-sm btn-danger" aria-label="Schließen" (click)="dismiss()">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+    <div class="card-body">
+        <form (ngSubmit)="submitForm()" #editForm="ngForm">
+            <div class="mb-3">
+                <label class="form-label">{{ 'COURSE_EDIT.LABEL_LECTURER' | translate }}</label>
+                <select class="form-select" [(ngModel)]="dataItem.lecturerId" name="lecturerId" required>
+                    <option [ngValue]="null">{{ 'COURSE_EDIT.SELECT_LECTURER' | translate }}</option>
+                    <option *ngFor="let lecturer of lecturers" [ngValue]="lecturer.id">
+                        {{ lecturer.lastName + ', ' + lecturer.firstName }}
+                    </option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">{{ 'COURSE_EDIT.LABEL_TITLE' | translate }}</label>
+                <input class="form-control" [(ngModel)]="dataItem.title" name="title" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">{{ 'COURSE_EDIT.LABEL_DESCRIPTION' | translate }}</label>
+                <textarea class="form-control" [(ngModel)]="dataItem.description" name="description" rows="3"></textarea>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">{{ 'COURSE_EDIT.LABEL_STARTDATE' | translate }}</label>
+                    <input type="date" class="form-control" [(ngModel)]="startDateString" name="startDate" required />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">{{ 'COURSE_EDIT.LABEL_ENDDATE' | translate }}</label>
+                    <input type="date" class="form-control" [(ngModel)]="endDateString" name="endDate" required />
+                </div>
+            </div>
+            <div class="d-flex justify-content-end gap-2 mt-4">
+                <button type="submit" class="btn btn-success" [disabled]="editForm.invalid || saveData">
+                    <i class="bi bi-check-circle me-1"></i>
+                    {{ 'COMMON.SAVE' | translate }}
+                </button>
+                <button type="button" class="btn btn-secondary" (click)="cancelForm()" [disabled]="saveData">
+                    <i class="bi bi-x-circle me-1"></i>
+                    {{ 'COMMON.CANCEL' | translate }}
+                </button>
+            </div>
+        </form>
+    </div>
+</div>

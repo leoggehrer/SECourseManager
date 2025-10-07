@@ -1,0 +1,155 @@
+{
+  "APP": {
+    "TITLE": "SETemplate",
+    "BRAND": "SETemplate"
+  },
+  "NAVIGATION": {
+    "DASHBOARD": "Dashboard"
+  },
+  "AUTH": {
+    "LOGIN": "Login",
+    "LOGOUT": "Logout",
+    "EMAIL": "Email",
+    "PASSWORD": "Password",
+    "LOGIN_ERROR": "Login failed"
+  },
+  "COMMON": {
+    "SAVE": "Save",
+    "CANCEL": "Cancel",
+    "DELETE": "Delete",
+    "EDIT": "Edit",
+    "ADD": "Add",
+    "CLOSE": "Close",
+    "REFRESH": "Refresh",
+    "SEARCH": "Search",
+    "SEARCH_PLACEHOLDER": "Search...",
+    "CONFIRM": "Confirm",
+    "YES": "Yes",
+    "NO": "No",
+    "OK": "OK",
+    "DELETE_CONFIRM": "Do you want to delete the entry '{{item}}'?",
+    "DELETE_TITLE": "Confirm Delete"
+  },
+  "DASHBOARD": {
+    "TITLE": "Dashboard",
+    "WELCOME": "Welcome to SETemplate!",
+    "PUBLIC_ACCESS": "Public Access",
+    "PROTECTED_AREA": "Protected Area",
+    "STATISTICS": "Statistics",
+    "RECENT_ACTIVITIES": "Recent Activities",
+    "CARDS": {
+      "DASHBOARD_TITLE": "Dashboard",
+      "DASHBOARD_TEXT": "Overview"
+    }
+  },
+  "STUDENT": {
+    "CARDS": {
+      "STUDENT_TITLE": "Students",
+      "STUDENT_TEXT": "Student Management"
+    }
+  },
+  "STUDENT_LIST": {
+    "TITLE": "Students",
+    "BACK_TO_DASHBOARD": "Back to Dashboard",
+    "ADD_ACTIVITY": "Add Student",
+    "SEARCH_PLACEHOLDER": "Search student...",
+    "REFRESH": "Refresh list",
+    "NO_NAME": "No name",
+    "EDIT": "Edit",
+    "DELETE": "Delete",
+    "EMPTY": "No students available"
+  },
+  "STUDENT_EDIT": {
+    "TITLE_CREATE": "Create Student",
+    "TITLE_EDIT": "Edit Student",
+    "LABEL_MATNUMBER": "Student Number",
+    "LABEL_TITLE": "Title",
+    "LABEL_FIRSTNAME": "First Name",
+    "LABEL_LASTNAME": "Last Name"
+  },
+  "LECTURER": {
+    "CARDS": {
+      "LECTURER_TITLE": "Lecturers",
+      "LECTURER_TEXT": "Lecturer Management"
+    }
+  },
+  "LECTURER_LIST": {
+    "TITLE": "Lecturers",
+    "BACK_TO_DASHBOARD": "Back to Dashboard",
+    "ADD_ACTIVITY": "Add Lecturer",
+    "SEARCH_PLACEHOLDER": "Search lecturer...",
+    "REFRESH": "Refresh list",
+    "NO_NAME": "No name",
+    "EDIT": "Edit",
+    "DELETE": "Delete",
+    "EMPTY": "No lecturers available"
+  },
+  "LECTURER_EDIT": {
+    "TITLE_CREATE": "Create Lecturer",
+    "TITLE_EDIT": "Edit Lecturer",
+    "LABEL_PERSONALNUMBER": "Personal Number",
+    "LABEL_TITLE": "Title",
+    "LABEL_FIRSTNAME": "First Name",
+    "LABEL_LASTNAME": "Last Name"
+  },
+  "COURSES": {
+    "CARDS": {
+      "COURSE_TITLE": "Courses",
+      "COURSE_TEXT": "Course Management"
+    }
+  },
+  "COURSE_LIST": {
+    "TITLE": "Courses",
+    "BACK_TO_DASHBOARD": "Back to Dashboard",
+    "ADD_ACTIVITY": "Add Course",
+    "SEARCH_PLACEHOLDER": "Search course...",
+    "REFRESH": "Refresh list",
+    "NO_TITLE": "No title",
+    "EDIT": "Edit",
+    "DELETE": "Delete",
+    "EMPTY": "No courses available"
+  },
+  "COURSE_EDIT": {
+    "TITLE_CREATE": "Create Course",
+    "TITLE_EDIT": "Edit Course",
+    "LABEL_TITLE": "Title",
+    "LABEL_DESCRIPTION": "Description",
+    "LABEL_LECTURER": "Lecturer",
+    "SELECT_LECTURER": "Please select...",
+    "LABEL_STARTDATE": "Start Date",
+    "LABEL_ENDDATE": "End Date"
+  },
+  "MESSAGE_BOX": {
+    "TITLE": "Notice",
+    "CONFIRM_TITLE": "Please confirm",
+    "CONFIRM": "Confirm",
+    "CANCEL": "Cancel",
+    "OK": "OK",
+    "CLOSE": "Close",
+    "YES": "Yes",
+    "NO": "No",
+    "SHOW_DETAILS": "Show details",
+    "HIDE_DETAILS": "Hide details",
+    "DETAILS": "Details"
+  },
+  "ERRORS": {
+    "GENERAL": "An error occurred",
+    "NETWORK": "Network error",
+    "VALIDATION": "Validation error",
+    "NOT_FOUND": "Not found",
+    "UNAUTHORIZED": "Unauthorized",
+    "CREATE_FAILED": "Error creating",
+    "SAVE_FAILED": "Error saving",
+    "DELETE_FAILED": "Error deleting"
+  },
+  "LANGUAGE": {
+    "TITLE": "Language"
+  },
+  "THEME": {
+    "TITLE": "Theme",
+    "LIGHT": "Light",
+    "DARK": "Dark",
+    "SWITCH_TO_LIGHT": "Switch to light theme",
+    "SWITCH_TO_DARK": "Switch to dark theme"
+  }
+}

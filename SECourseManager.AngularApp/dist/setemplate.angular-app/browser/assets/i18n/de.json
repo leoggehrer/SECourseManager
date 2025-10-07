@@ -1,0 +1,155 @@
+{
+  "APP": {
+    "TITLE": "SETemplate",
+    "BRAND": "SETemplate"
+  },
+  "NAVIGATION": {
+    "DASHBOARD": "Dashboard"
+  },
+  "AUTH": {
+    "LOGIN": "Anmelden",
+    "LOGOUT": "Abmelden",
+    "EMAIL": "E-Mail",
+    "PASSWORD": "Passwort",
+    "LOGIN_ERROR": "Anmeldung fehlgeschlagen"
+  },
+  "COMMON": {
+    "SAVE": "Speichern",
+    "CANCEL": "Abbrechen",
+    "DELETE": "Löschen",
+    "EDIT": "Bearbeiten",
+    "ADD": "Hinzufügen",
+    "CLOSE": "Schließen",
+    "REFRESH": "Aktualisieren",
+    "SEARCH": "Suchen",
+    "SEARCH_PLACEHOLDER": "Suche...",
+    "CONFIRM": "Bestätigen",
+    "YES": "Ja",
+    "NO": "Nein",
+    "OK": "OK",
+    "DELETE_CONFIRM": "Möchten Sie den Eintrag '{{item}}' löschen?",
+    "DELETE_TITLE": "Löschen bestätigen"
+  },
+  "DASHBOARD": {
+    "TITLE": "Dashboard",
+    "WELCOME": "Willkommen im SETemplate!",
+    "PUBLIC_ACCESS": "Öffentlicher Zugang",
+    "PROTECTED_AREA": "Geschützter Bereich",
+    "STATISTICS": "Statistiken",
+    "RECENT_ACTIVITIES": "Letzte Aktivitäten",
+    "CARDS": {
+      "DASHBOARD_TITLE": "Dashboard",
+      "DASHBOARD_TEXT": "Übersicht"
+    }
+  },
+  "STUDENT": {
+    "CARDS": {
+      "STUDENT_TITLE": "Studenten",
+      "STUDENT_TEXT": "Studentenverwaltung"
+    }
+  },
+  "STUDENT_LIST": {
+    "TITLE": "Studenten",
+    "BACK_TO_DASHBOARD": "Zurück zum Dashboard",
+    "ADD_ACTIVITY": "Student hinzufügen",
+    "SEARCH_PLACEHOLDER": "Student suchen...",
+    "REFRESH": "Liste aktualisieren",
+    "NO_NAME": "Kein Name",
+    "EDIT": "Bearbeiten",
+    "DELETE": "Löschen",
+    "EMPTY": "Keine Studenten vorhanden"
+  },
+  "STUDENT_EDIT": {
+    "TITLE_CREATE": "Student erstellen",
+    "TITLE_EDIT": "Student bearbeiten",
+    "LABEL_MATNUMBER": "Matrikelnummer",
+    "LABEL_TITLE": "Titel",
+    "LABEL_FIRSTNAME": "Vorname",
+    "LABEL_LASTNAME": "Nachname"
+  },
+  "LECTURER": {
+    "CARDS": {
+      "LECTURER_TITLE": "Dozenten",
+      "LECTURER_TEXT": "Dozentenverwaltung"
+    }
+  },
+  "LECTURER_LIST": {
+    "TITLE": "Dozenten",
+    "BACK_TO_DASHBOARD": "Zurück zum Dashboard",
+    "ADD_ACTIVITY": "Dozent hinzufügen",
+    "SEARCH_PLACEHOLDER": "Dozent suchen...",
+    "REFRESH": "Liste aktualisieren",
+    "NO_NAME": "Kein Name",
+    "EDIT": "Bearbeiten",
+    "DELETE": "Löschen",
+    "EMPTY": "Keine Dozenten vorhanden"
+  },
+  "LECTURER_EDIT": {
+    "TITLE_CREATE": "Dozent erstellen",
+    "TITLE_EDIT": "Dozent bearbeiten",
+    "LABEL_PERSONALNUMBER": "Personalnummer",
+    "LABEL_TITLE": "Titel",
+    "LABEL_FIRSTNAME": "Vorname",
+    "LABEL_LASTNAME": "Nachname"
+  },
+  "COURSES": {
+    "CARDS": {
+      "COURSE_TITLE": "Kurse",
+      "COURSE_TEXT": "Kursverwaltung"
+    }
+  },
+  "COURSE_LIST": {
+    "TITLE": "Kurse",
+    "BACK_TO_DASHBOARD": "Zurück zum Dashboard",
+    "ADD_ACTIVITY": "Kurs hinzufügen",
+    "SEARCH_PLACEHOLDER": "Kurs suchen...",
+    "REFRESH": "Liste aktualisieren",
+    "NO_TITLE": "Kein Titel",
+    "EDIT": "Bearbeiten",
+    "DELETE": "Löschen",
+    "EMPTY": "Keine Kurse vorhanden"
+  },
+  "COURSE_EDIT": {
+    "TITLE_CREATE": "Kurs erstellen",
+    "TITLE_EDIT": "Kurs bearbeiten",
+    "LABEL_TITLE": "Titel",
+    "LABEL_DESCRIPTION": "Beschreibung",
+    "LABEL_LECTURER": "Dozent",
+    "SELECT_LECTURER": "Bitte wählen...",
+    "LABEL_STARTDATE": "Startdatum",
+    "LABEL_ENDDATE": "Enddatum"
+  },
+  "MESSAGE_BOX": {
+    "TITLE": "Hinweis",
+    "CONFIRM_TITLE": "Bitte bestätigen",
+    "CONFIRM": "Bestätigen",
+    "CANCEL": "Abbrechen",
+    "OK": "OK",
+    "CLOSE": "Schließen",
+    "YES": "Ja",
+    "NO": "Nein",
+    "SHOW_DETAILS": "Details anzeigen",
+    "HIDE_DETAILS": "Details ausblenden",
+    "DETAILS": "Details"
+  },
+  "ERRORS": {
+    "GENERAL": "Ein Fehler ist aufgetreten",
+    "NETWORK": "Netzwerkfehler",
+    "VALIDATION": "Validierungsfehler",
+    "NOT_FOUND": "Nicht gefunden",
+    "UNAUTHORIZED": "Nicht autorisiert",
+    "CREATE_FAILED": "Fehler beim Erstellen",
+    "SAVE_FAILED": "Fehler beim Speichern",
+    "DELETE_FAILED": "Fehler beim Löschen"
+  },
+  "LANGUAGE": {
+    "TITLE": "Sprache"
+  },
+  "THEME": {
+    "TITLE": "Design",
+    "LIGHT": "Hell",
+    "DARK": "Dunkel",
+    "SWITCH_TO_LIGHT": "Zu hellem Design wechseln",
+    "SWITCH_TO_DARK": "Zu dunklem Design wechseln"
+  }
+}
