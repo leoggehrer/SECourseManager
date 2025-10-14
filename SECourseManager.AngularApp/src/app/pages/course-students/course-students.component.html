@@ -1,13 +1,14 @@
 <div class="container mt-4">
   <!-- Header -->
   <div class="d-flex justify-content-between align-items-center mb-4 p-3 bg-secondary text-white shadow-sm rounded">
-    <h3 class="mb-0 flex-grow-1">{{ 'COURSE_LIST.TITLE' | translate }}</h3>
-    <a routerLink="/courses" class="btn btn-outline-light" title="{{ 'COURSE_LIST.BACK_TO_DASHBOARD' | translate }}"
+    <h3 class="mb-0 flex-grow-1">{{ 'COURSESTUDENTS_LIST.TITLE' | translate }}</h3>
+    <a routerLink="/courses" class="btn btn-outline-light" title="{{ 'COURSESTUDENTS_LIST.BACK_TO_DASHBOARD' | translate }}"
       data-bs-toggle="tooltip" data-bs-placement="top">
       <i class="bi bi-arrow-left-circle"></i>
     </a>
   </div>
 
+  <!-- Master Course -->
   <div class="list-group">
     <div
       class="list-group-item list-group-item-action flex-column flex-md-row d-flex align-items-start align-items-md-center justify-content-between mb-2 shadow-sm">
@@ -15,7 +16,7 @@
         <!-- course Details -->
         <div class="fw-bold mb-1">
           <i class="bi bi-book"></i>
-          <span class="ms-1">{{ course.title || ('COURSE_LIST.NO_TITLE' | translate) }}</span>
+          <span class="ms-1">{{ course.title || ('COURSESTUDENTS_LIST.NO_TITLE' | translate) }}</span>
         </div>
         <div class="small text-muted mb-2" *ngIf="course.description">
           <i class="bi bi-card-text"></i>
@@ -34,4 +35,51 @@
     </div>
   </div>
 
+  <div class="d-flex flex-column flex-md-row mb-3 gap-2">
+    <button class="btn btn-primary" (click)="addCommand()" [disabled]="selectedStudentId === 0" data-bs-toggle="tooltip"
+      [title]="'COURSESTUDENTS_LIST.ADD_ACTIVITY' | translate">
+      <i class="bi bi-plus"></i>
+    </button>
+
+    <select id="student" name="studentId" class="form-select" [(ngModel)]="selectedStudentId" #studentId="ngModel"
+      required>
+      <option *ngFor="let item of availableStudents" [ngValue]="item.id">
+        {{ item.lastName + ', ' + item.firstName }}
+      </option>
+    </select>
+    <div class="invalid-feedback" *ngIf="studentId.invalid && studentId.touched">
+      Bitte wähle einen Student.
+    </div>
+  </div>
+
+  <!-- Details Students -->
+    <!-- List Group -->
+	<ul class="list-group">
+		<li *ngFor="let item of courseXStudents" class="list-group-item list-group-item-action flex-column flex-md-row d-flex align-items-start align-items-md-center justify-content-between mb-2 shadow-sm">
+			<div class="flex-grow-1">
+				<div class="fw-bold mb-1">
+					<i class="bi bi-person-badge"></i>
+					<span class="ms-1">{{ item.student?.lastName + ' ' + item.student?.firstName || ('COURSESTUDENTS_LIST.NO_NAME' | translate) }}</span>
+				</div>
+				<div class="small text-muted mb-2" *ngIf="item.student?.matNumber">
+					<i class="bi bi-envelope"></i>
+					<span class="ms-1">{{ item.student?.matNumber }}</span>
+				</div>
+			</div>
+
+            <!-- Action Buttons -->
+			<div class="d-flex gap-2 mt-3 mt-md-0">
+				<button
+					*ngIf="true"
+					class="btn btn-sm btn-outline-danger"
+					(click)="deleteCommand(item)"
+					[title]="'COURSESTUDENTS_LIST.DELETE' | translate">
+					<i class="bi bi-trash"></i>
+				</button>
+			</div>
+		</li>
+		<li *ngIf="courseXStudents.length === 0" class="list-group-item text-center text-muted">
+			{{ 'COURSESTUDENTS_LIST.EMPTY' | translate }}
+		</li>
+	</ul>
 </div>
